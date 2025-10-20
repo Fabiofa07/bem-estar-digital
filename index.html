@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel de Bem-Estar</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🌿 Painel de Bem-Estar</h1>
+    <button id="toggleTema">🌙 Alternar Tema</button>
+  </header>
+
+  <main>
+    <section id="humor">
+      <h2>Como você está se sentindo hoje?</h2>
+      <div class="humor-opcoes">
+        <button>😊 Feliz</button>
+        <button>😐 Neutro</button>
+        <button>😟 Triste</button>
+        <button>😰 Ansioso</button>
+      </div>
+      <p id="humorSalvo"></p>
+    </section>
+
+    <section id="metas">
+      <h2>🎯 Metas de Bem-Estar</h2>
+      <ul>
+        <li><input type="checkbox" id="agua" /> Beber 2L de água</li>
+        <li><input type="checkbox" id="sono" /> Dormir 8 horas</li>
+        <li><input type="checkbox" id="caminhada" /> Caminhar 30 minutos</li>
+      </ul>
+    </section>
+
+    <section id="diario">
+      <h2>📓 Diário Pessoal</h2>
+      <textarea placeholder="Escreva aqui como foi seu dia..."></textarea>
+      <button onclick="salvarDiario()">Salvar</button>
+    </section>
+
+    <section id="frase">
+      <h2>💬 Frase Motivacional</h2>
+      <p id="fraseMotivacional"></p>
+    </section>
+
+    <section id="grafico">
+      <h2>📊 Seu Humor na Semana</h2>
+      <canvas id="graficoHumor" width="400" height="200"></canvas>
+    </section>
+  </main>
+
+  <footer>
+    <p>Desenvolvido por Fabio 🧠</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
